@@ -418,27 +418,3 @@ Guests reach the internet but not the server VLAN. Test by pinging from a VLAN 3
 host to `192.168.10.10` — it should fail while other pings still work.
 
 ---
-
-## What to screenshot
-
-| File | Content |
-|---|---|
-| `07-packet-tracer-topology.png` | The full canvas with green link lights |
-| `08-show-interfaces-trunk.png` | Trunk carrying VLANs 10 and 20 |
-| `09-inter-vlan-ping.png` | PC01 successfully pinging 192.168.10.10 |
-| `10-dot1q-tag-simulation.png` | PDU details showing the 802.1Q tag on the trunk |
-| `11-show-vlan-brief.png` | Ports correctly assigned to VLANs |
-
----
-
-## For your resume
-
-> **Segmented Network Design** | Cisco Packet Tracer, 802.1Q, inter-VLAN routing
-> - Designed and configured a two-VLAN network with an 802.1Q trunk and
->   router-on-a-stick inter-VLAN routing, verifying end-to-end reachability between
->   separated server and client subnets.
-> - Implemented DHCP relay via `ip helper-address` so clients could obtain leases from
->   a server in a different subnet, and used Packet Tracer simulation mode to trace
->   frame tagging across the trunk.
-
-Only claim the second bullet if you actually did extension 1.
